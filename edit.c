@@ -4,7 +4,8 @@
 
 // Simple helper to swap bytes (Big Endian <-> Little Endian)
 
-// hello hii
+// hello hii how
+// yes
 
 int swap_endian(int val) {
     char *p = (char *)&val;
