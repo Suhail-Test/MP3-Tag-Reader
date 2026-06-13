@@ -3,6 +3,9 @@
 #include <stdlib.h>
 
 // Simple helper to swap bytes (Big Endian <-> Little Endian)
+
+// hello hii
+
 int swap_endian(int val) {
     char *p = (char *)&val;
     char temp;
